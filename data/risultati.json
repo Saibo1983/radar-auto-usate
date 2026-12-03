@@ -1,5 +1,5 @@
 {
- "data": "2026-11-29T19:24+01:00",
+ "data": "2026-12-03T13:10+01:00",
  "siti": [
   {
    "ricerca": "Fiat Panda",
@@ -46,13 +46,13 @@
   {
    "ricerca": "Volkswagen up!",
    "sito": "AutoScout24",
-   "letti": 19,
+   "letti": 20,
    "corrispondono": 5
   },
   {
    "ricerca": "Volkswagen up!",
    "sito": "Subito",
-   "letti": 42,
+   "letti": 40,
    "corrispondono": 0
   },
   {
@@ -70,8 +70,8 @@
   {
    "ricerca": "Volkswagen up!",
    "sito": "Automoto",
-   "letti": null,
-   "corrispondono": null
+   "letti": 1,
+   "corrispondono": 0
   },
   {
    "ricerca": "Volkswagen up!",
@@ -86,9 +86,7 @@
    "corrispondono": 0
   }
  ],
- "problemi": [
-  "Automoto (Volkswagen up!): non raggiungibile, HTTP 404"
- ],
+ "problemi": [],
  "ricerche": [
   {
    "id": "rmvh3fyry",
@@ -109,6 +107,19 @@
     },
     {
      "titolo": "Fiat Panda",
+     "prezzo": 8750,
+     "anno": 2018,
+     "km": 97185,
+     "carburante": "Benzina",
+     "cambio": "Automatico",
+     "luogo": "Apiro",
+     "url": "https://www.autoscout24.it/annunci/fiat-panda-0-9-twinair-gancio-di-traino-automatica-benzina-cat_ma28mo1746-290c4a0c-8989-4c0b-a3f6-5e8bded8da4e",
+     "immagine": "https://prod.pictures.autoscout24.net/listing-images/290c4a0c-8989-4c0b-a3f6-5e8bded8da4e_11aef09f-2aee-4306-9309-14dc42e2ffd2.jpg/250x188.webp",
+     "sito": "AutoScout24",
+     "nuovo": false
+    },
+    {
+     "titolo": "Fiat Panda",
      "prezzo": 8900,
      "anno": 2018,
      "km": 168027,
@@ -117,19 +128,6 @@
      "luogo": "Atena Lucana",
      "url": "https://www.autoscout24.it/annunci/fiat-panda-0-9-twinair-turbo-ss-lounge-dual-logic-benzina-argento-cat_ma28mo1746-8b65a1b9-9c18-46ce-aa8e-787b5c3bfe36",
      "immagine": "https://prod.pictures.autoscout24.net/listing-images/8b65a1b9-9c18-46ce-aa8e-787b5c3bfe36_36481b65-9937-400f-af2a-7f4afb337a09.jpg/250x188.webp",
-     "sito": "AutoScout24",
-     "nuovo": false
-    },
-    {
-     "titolo": "Fiat Panda",
-     "prezzo": 8950,
-     "anno": 2018,
-     "km": 97185,
-     "carburante": "Benzina",
-     "cambio": "Automatico",
-     "luogo": "Apiro",
-     "url": "https://www.autoscout24.it/annunci/fiat-panda-0-9-twinair-gancio-di-traino-automatica-benzina-cat_ma28mo1746-290c4a0c-8989-4c0b-a3f6-5e8bded8da4e",
-     "immagine": "https://prod.pictures.autoscout24.net/listing-images/290c4a0c-8989-4c0b-a3f6-5e8bded8da4e_11aef09f-2aee-4306-9309-14dc42e2ffd2.jpg/250x188.webp",
      "sito": "AutoScout24",
      "nuovo": false
     },

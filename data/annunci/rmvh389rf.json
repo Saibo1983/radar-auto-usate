@@ -1,16 +1,16 @@
 {
- "data": "2026-11-29T19:24+01:00",
+ "data": "2026-12-03T13:10+01:00",
  "siti": [
   {
    "ricerca": "Volkswagen up!",
    "sito": "AutoScout24",
-   "letti": 19,
+   "letti": 20,
    "corrispondono": 5
   },
   {
    "ricerca": "Volkswagen up!",
    "sito": "Subito",
-   "letti": 42,
+   "letti": 40,
    "corrispondono": 0
   },
   {
@@ -28,8 +28,8 @@
   {
    "ricerca": "Volkswagen up!",
    "sito": "Automoto",
-   "letti": null,
-   "corrispondono": null
+   "letti": 1,
+   "corrispondono": 0
   },
   {
    "ricerca": "Volkswagen up!",
@@ -44,9 +44,7 @@
    "corrispondono": 0
   }
  ],
- "problemi": [
-  "Automoto (Volkswagen up!): non raggiungibile, HTTP 404"
- ],
+ "problemi": [],
  "ricerche": [
   {
    "id": "rmvh389rf",
