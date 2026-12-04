@@ -1,11 +1,11 @@
 {
- "data": "2026-12-03T13:10+01:00",
+ "data": "2026-12-04T19:34+01:00",
  "siti": [
   {
    "ricerca": "Fiat Panda",
    "sito": "AutoScout24",
    "letti": 20,
-   "corrispondono": 7
+   "corrispondono": 8
   },
   {
    "ricerca": "Fiat Panda",
@@ -34,8 +34,8 @@
   {
    "ricerca": "Fiat Panda",
    "sito": "Autohero",
-   "letti": 24,
-   "corrispondono": 0
+   "letti": null,
+   "corrispondono": null
   },
   {
    "ricerca": "Fiat Panda",
@@ -44,7 +44,10 @@
    "corrispondono": 0
   }
  ],
- "problemi": [],
+ "problemi": [
+  "Autohero (Fiat Panda): non raggiungibile, HTTP 403",
+  "Autohero (Volkswagen up!): non raggiungibile, HTTP 403"
+ ],
  "ricerche": [
   {
    "id": "rmvh3fyry",
@@ -114,6 +117,19 @@
      "immagine": "https://prod.pictures.autoscout24.net/listing-images/d78f083b-1d41-4be1-afe8-d8202ff8c89f_a8650d0e-7eba-4b9e-8cb2-9562a42739be.jpg/250x188.webp",
      "sito": "AutoScout24",
      "nuovo": false
+    },
+    {
+     "titolo": "Fiat Grande Panda",
+     "prezzo": 18300,
+     "anno": 2026,
+     "km": 22131,
+     "carburante": "Elettrica/Benzina",
+     "cambio": "Automatico",
+     "luogo": "Sant'Angelo In Formis - Caserta- Ce",
+     "url": "https://www.autoscout24.it/annunci/fiat-grande-panda-1-2-hybrid-110-cv-ss-la-prima-elettrica-benzina-rosso-cat_ma28mo76901-db882127-6eb8-49f3-ae55-ed416a851d06",
+     "immagine": "https://prod.pictures.autoscout24.net/listing-images/db882127-6eb8-49f3-ae55-ed416a851d06_359a800a-c07a-4cc8-b719-f16f09cadf8f.jpg/250x188.webp",
+     "sito": "AutoScout24",
+     "nuovo": true
     },
     {
      "titolo": "Fiat Panda",

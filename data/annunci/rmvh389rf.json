@@ -1,5 +1,5 @@
 {
- "data": "2026-12-03T13:10+01:00",
+ "data": "2026-12-04T19:34+01:00",
  "siti": [
   {
    "ricerca": "Volkswagen up!",
@@ -10,7 +10,7 @@
   {
    "ricerca": "Volkswagen up!",
    "sito": "Subito",
-   "letti": 40,
+   "letti": 42,
    "corrispondono": 0
   },
   {
@@ -34,8 +34,8 @@
   {
    "ricerca": "Volkswagen up!",
    "sito": "Autohero",
-   "letti": 0,
-   "corrispondono": 0
+   "letti": null,
+   "corrispondono": null
   },
   {
    "ricerca": "Volkswagen up!",
@@ -44,7 +44,10 @@
    "corrispondono": 0
   }
  ],
- "problemi": [],
+ "problemi": [
+  "Autohero (Fiat Panda): non raggiungibile, HTTP 403",
+  "Autohero (Volkswagen up!): non raggiungibile, HTTP 403"
+ ],
  "ricerche": [
   {
    "id": "rmvh389rf",
