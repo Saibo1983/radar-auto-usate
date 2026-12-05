@@ -1,15 +1,15 @@
-# Prova del 04/12/2026 19:34
+# Prova del 05/12/2026 19:31
 
 | Ricerca | Sito | Annunci letti | Corrispondono |
 |---|---|---|---|
-| Fiat Panda | [AutoScout24](https://www.autoscout24.it/lst/fiat/panda?atype=C&cy=I&damaged_listing=exclude&sort=age&desc=1&ustate=N%2CU&fregfrom=2018&fuel=B&gear=A) | 20 | 8 |
+| Fiat Panda | [AutoScout24](https://www.autoscout24.it/lst/fiat/panda?atype=C&cy=I&damaged_listing=exclude&sort=age&desc=1&ustate=N%2CU&fregfrom=2018&fuel=B&gear=A) | 19 | 7 |
 | Fiat Panda | [Subito](https://www.subito.it/annunci-italia/vendita/auto/?q=Fiat+Panda&ys=2018) | 42 | 0 |
 | Fiat Panda | [Automobile.it](https://www.automobile.it/fiat-panda) | 20 | 0 |
 | Fiat Panda | [Quattroruote](https://www.quattroruote.it/auto-usate/annunci/marca-fiat/modello-panda/anno-dal-2018) | 15 | 0 |
 | Fiat Panda | [Automoto](https://www.automoto.it/auto-usate/fiat/panda) | 13 | 0 |
 | Fiat Panda | [Autohero](https://www.autohero.com/it/search/?brand=fiat&model=panda) | non raggiungibile |  |
 | Fiat Panda | [Spoticar](https://www.spoticar.it/trova-veicoli-usati/fiat/panda) | 11 | 0 |
-| Volkswagen up! | [AutoScout24](https://www.autoscout24.it/lst/volkswagen/up?atype=C&cy=I&damaged_listing=exclude&sort=age&desc=1&ustate=N%2CU&fregfrom=2018&kmto=150000&fuel=B&gear=A) | 20 | 5 |
+| Volkswagen up! | [AutoScout24](https://www.autoscout24.it/lst/volkswagen/up?atype=C&cy=I&damaged_listing=exclude&sort=age&desc=1&ustate=N%2CU&fregfrom=2018&kmto=150000&fuel=B&gear=A) | 19 | 5 |
 | Volkswagen up! | [Subito](https://www.subito.it/annunci-italia/vendita/auto/?q=Volkswagen+up%21&ys=2018) | 42 | 0 |
 | Volkswagen up! | [Automobile.it](https://www.automobile.it/vw-up) | 20 | 0 |
 | Volkswagen up! | [Quattroruote](https://www.quattroruote.it/auto-usate/annunci/marca-volkswagen/modello-up/anno-dal-2018) | 15 | 0 |
@@ -24,13 +24,12 @@
 
 ## Annunci trovati
 
-### Fiat Panda (8)
+### Fiat Panda (7)
 - [Fiat Panda](https://www.autoscout24.it/annunci/fiat-panda-panda-automatica-e-freno-sotto-sterzo-benzina-grigio-cat_ma28mo1746-e1741a1c-9ac4-44a1-809a-6ebe30e7d9e3) · 7800 € · 2018 · 170000 km · AutoScout24
 - [Fiat Panda](https://www.autoscout24.it/annunci/fiat-panda-0-9-twinair-gancio-di-traino-automatica-benzina-cat_ma28mo1746-290c4a0c-8989-4c0b-a3f6-5e8bded8da4e) · 8750 € · 2018 · 97185 km · AutoScout24
 - [Fiat Panda](https://www.autoscout24.it/annunci/fiat-panda-0-9-twinair-turbo-ss-lounge-dual-logic-benzina-argento-cat_ma28mo1746-8b65a1b9-9c18-46ce-aa8e-787b5c3bfe36) · 8900 € · 2018 · 168027 km · AutoScout24
 - [Fiat Panda](https://www.autoscout24.it/annunci/fiat-panda-0-9-t-air-t-easy-s-benzina-rosso-cat_ma28mo1746-028ead0e-067f-41c7-86a4-7bf93b12db2c) · 9700 € · 2018 · 32322 km · AutoScout24
 - [Fiat Panda](https://www.autoscout24.it/annunci/fiat-panda-0-9-twinair-turbo-85cv-e6-ss-easy-dualogic-benzina-rosso-cat_ma28mo1746-d78f083b-1d41-4be1-afe8-d8202ff8c89f) · 9900 € · 2018 · 112600 km · AutoScout24
-- [Fiat Grande Panda](https://www.autoscout24.it/annunci/fiat-grande-panda-1-2-hybrid-110-cv-ss-la-prima-elettrica-benzina-rosso-cat_ma28mo76901-db882127-6eb8-49f3-ae55-ed416a851d06) · 18300 € · 2026 · 22131 km · AutoScout24
 - [Fiat Panda](https://www.autoscout24.it/annunci/fiat-panda-benzina-cat_ma28mo1746-166f540e-fc24-41d0-bd3a-dc3decec41d8) · 19999 € · 2026 · 4900 km · AutoScout24
 - [Fiat Panda](https://www.autoscout24.it/annunci/fiat-panda-benzina-cat_ma28mo1746-33fa0085-b1fe-4522-b313-658fc4447f2c) · 21900 € · 2025 · 0 km · AutoScout24
 
