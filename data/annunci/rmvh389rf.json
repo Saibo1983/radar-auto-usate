@@ -1,5 +1,5 @@
 {
- "data": "2026-12-06T19:25+01:00",
+ "data": "2026-12-08T22:39+01:00",
  "siti": [
   {
    "ricerca": "Volkswagen up!",
@@ -67,19 +67,6 @@
      "nuovo": false
     },
     {
-     "titolo": "Volkswagen up! 1.0 3p. move BlueMotion Technology",
-     "prezzo": 8800,
-     "anno": 2018,
-     "km": 104000,
-     "carburante": "Benzina",
-     "cambio": "Automatico",
-     "luogo": "La Spezia",
-     "url": "https://www.subito.it/auto/volkswagen-up-1-0-3p-move-bluemotion-technology-la-spezia-660832381.htm",
-     "immagine": "",
-     "sito": "Subito",
-     "nuovo": false
-    },
-    {
      "titolo": "Volkswagen up!",
      "prezzo": 10900,
      "anno": 2018,
@@ -104,6 +91,19 @@
      "immagine": "https://prod.pictures.autoscout24.net/listing-images/af75587f-d7ff-45af-b7b7-effc7697c3c1_888b2b30-605c-4179-971a-aad8e2cb1c5f.jpg/250x188.webp",
      "sito": "AutoScout24",
      "nuovo": false
+    },
+    {
+     "titolo": "VolksWagen Up! come nuova",
+     "prezzo": 11000,
+     "anno": 2018,
+     "km": 26580,
+     "carburante": "Benzina",
+     "cambio": "Sequenziale",
+     "luogo": "Genova",
+     "url": "https://www.subito.it/auto/volkswagen-up-come-nuova-genova-671228779.htm",
+     "immagine": "",
+     "sito": "Subito",
+     "nuovo": true
     },
     {
      "titolo": "Volkswagen up!",
