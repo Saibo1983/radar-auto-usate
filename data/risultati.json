@@ -1,11 +1,11 @@
 {
- "data": "2026-12-08T22:39+01:00",
+ "data": "2026-12-16T20:44+01:00",
  "siti": [
   {
    "ricerca": "Fiat Panda",
    "sito": "AutoScout24",
    "letti": 20,
-   "corrispondono": 7
+   "corrispondono": 6
   },
   {
    "ricerca": "Fiat Panda",
@@ -34,8 +34,8 @@
   {
    "ricerca": "Fiat Panda",
    "sito": "Autohero",
-   "letti": null,
-   "corrispondono": null
+   "letti": 24,
+   "corrispondono": 0
   },
   {
    "ricerca": "Fiat Panda",
@@ -52,8 +52,8 @@
   {
    "ricerca": "Volkswagen up!",
    "sito": "Subito",
-   "letti": 41,
-   "corrispondono": 1
+   "letti": 42,
+   "corrispondono": 0
   },
   {
    "ricerca": "Volkswagen up!",
@@ -70,14 +70,14 @@
   {
    "ricerca": "Volkswagen up!",
    "sito": "Automoto",
-   "letti": 1,
+   "letti": 13,
    "corrispondono": 0
   },
   {
    "ricerca": "Volkswagen up!",
    "sito": "Autohero",
-   "letti": null,
-   "corrispondono": null
+   "letti": 0,
+   "corrispondono": 0
   },
   {
    "ricerca": "Volkswagen up!",
@@ -86,10 +86,7 @@
    "corrispondono": 0
   }
  ],
- "problemi": [
-  "Autohero (Fiat Panda): non raggiungibile, HTTP 403",
-  "Autohero (Volkswagen up!): non raggiungibile, HTTP 403"
- ],
+ "problemi": [],
  "ricerche": [
   {
    "id": "rmvh3fyry",
@@ -110,7 +107,7 @@
     },
     {
      "titolo": "Fiat Panda",
-     "prezzo": 8750,
+     "prezzo": 8500,
      "anno": 2018,
      "km": 97185,
      "carburante": "Benzina",
@@ -131,19 +128,6 @@
      "luogo": "Atena Lucana",
      "url": "https://www.autoscout24.it/annunci/fiat-panda-0-9-twinair-turbo-ss-lounge-dual-logic-benzina-argento-cat_ma28mo1746-8b65a1b9-9c18-46ce-aa8e-787b5c3bfe36",
      "immagine": "https://prod.pictures.autoscout24.net/listing-images/8b65a1b9-9c18-46ce-aa8e-787b5c3bfe36_36481b65-9937-400f-af2a-7f4afb337a09.jpg/250x188.webp",
-     "sito": "AutoScout24",
-     "nuovo": false
-    },
-    {
-     "titolo": "Fiat Panda",
-     "prezzo": 9700,
-     "anno": 2018,
-     "km": 32322,
-     "carburante": "Benzina",
-     "cambio": "Automatico",
-     "luogo": "Acerra - NA",
-     "url": "https://www.autoscout24.it/annunci/fiat-panda-0-9-t-air-t-easy-s-benzina-rosso-cat_ma28mo1746-028ead0e-067f-41c7-86a4-7bf93b12db2c",
-     "immagine": "https://prod.pictures.autoscout24.net/listing-images/028ead0e-067f-41c7-86a4-7bf93b12db2c_12e50dec-cfa9-4889-8a32-bee83988c4cb.jpg/250x188.webp",
      "sito": "AutoScout24",
      "nuovo": false
     },
@@ -230,19 +214,6 @@
      "immagine": "https://prod.pictures.autoscout24.net/listing-images/af75587f-d7ff-45af-b7b7-effc7697c3c1_888b2b30-605c-4179-971a-aad8e2cb1c5f.jpg/250x188.webp",
      "sito": "AutoScout24",
      "nuovo": false
-    },
-    {
-     "titolo": "VolksWagen Up! come nuova",
-     "prezzo": 11000,
-     "anno": 2018,
-     "km": 26580,
-     "carburante": "Benzina",
-     "cambio": "Sequenziale",
-     "luogo": "Genova",
-     "url": "https://www.subito.it/auto/volkswagen-up-come-nuova-genova-671228779.htm",
-     "immagine": "",
-     "sito": "Subito",
-     "nuovo": true
     },
     {
      "titolo": "Volkswagen up!",

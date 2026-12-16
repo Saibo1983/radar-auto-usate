@@ -1,5 +1,5 @@
 {
- "data": "2026-12-08T22:39+01:00",
+ "data": "2026-12-16T20:44+01:00",
  "siti": [
   {
    "ricerca": "Volkswagen up!",
@@ -10,8 +10,8 @@
   {
    "ricerca": "Volkswagen up!",
    "sito": "Subito",
-   "letti": 41,
-   "corrispondono": 1
+   "letti": 42,
+   "corrispondono": 0
   },
   {
    "ricerca": "Volkswagen up!",
@@ -28,14 +28,14 @@
   {
    "ricerca": "Volkswagen up!",
    "sito": "Automoto",
-   "letti": 1,
+   "letti": 13,
    "corrispondono": 0
   },
   {
    "ricerca": "Volkswagen up!",
    "sito": "Autohero",
-   "letti": null,
-   "corrispondono": null
+   "letti": 0,
+   "corrispondono": 0
   },
   {
    "ricerca": "Volkswagen up!",
@@ -44,10 +44,7 @@
    "corrispondono": 0
   }
  ],
- "problemi": [
-  "Autohero (Fiat Panda): non raggiungibile, HTTP 403",
-  "Autohero (Volkswagen up!): non raggiungibile, HTTP 403"
- ],
+ "problemi": [],
  "ricerche": [
   {
    "id": "rmvh389rf",
@@ -91,19 +88,6 @@
      "immagine": "https://prod.pictures.autoscout24.net/listing-images/af75587f-d7ff-45af-b7b7-effc7697c3c1_888b2b30-605c-4179-971a-aad8e2cb1c5f.jpg/250x188.webp",
      "sito": "AutoScout24",
      "nuovo": false
-    },
-    {
-     "titolo": "VolksWagen Up! come nuova",
-     "prezzo": 11000,
-     "anno": 2018,
-     "km": 26580,
-     "carburante": "Benzina",
-     "cambio": "Sequenziale",
-     "luogo": "Genova",
-     "url": "https://www.subito.it/auto/volkswagen-up-come-nuova-genova-671228779.htm",
-     "immagine": "",
-     "sito": "Subito",
-     "nuovo": true
     },
     {
      "titolo": "Volkswagen up!",
