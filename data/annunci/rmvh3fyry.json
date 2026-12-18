@@ -1,10 +1,10 @@
 {
- "data": "2026-12-17T17:10+01:00",
+ "data": "2026-12-18T17:00+01:00",
  "siti": [
   {
    "ricerca": "Fiat Panda",
    "sito": "AutoScout24",
-   "letti": 19,
+   "letti": 20,
    "corrispondono": 6
   },
   {
@@ -91,7 +91,7 @@
     },
     {
      "titolo": "Fiat Panda",
-     "prezzo": 9900,
+     "prezzo": 9850,
      "anno": 2018,
      "km": 112600,
      "carburante": "Benzina",
