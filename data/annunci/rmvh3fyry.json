@@ -1,16 +1,16 @@
 {
- "data": "2026-12-20T16:29+01:00",
+ "data": "2026-12-21T20:37+01:00",
  "siti": [
   {
    "ricerca": "Fiat Panda",
    "sito": "AutoScout24",
    "letti": 20,
-   "corrispondono": 4
+   "corrispondono": 5
   },
   {
    "ricerca": "Fiat Panda",
    "sito": "Subito",
-   "letti": 42,
+   "letti": 41,
    "corrispondono": 0
   },
   {
@@ -99,6 +99,19 @@
      "luogo": "Gallarate",
      "url": "https://www.autoscout24.it/annunci/fiat-panda-0-9-twinair-turbo-85cv-e6-ss-easy-dualogic-benzina-rosso-cat_ma28mo1746-d78f083b-1d41-4be1-afe8-d8202ff8c89f",
      "immagine": "https://prod.pictures.autoscout24.net/listing-images/d78f083b-1d41-4be1-afe8-d8202ff8c89f_a8650d0e-7eba-4b9e-8cb2-9562a42739be.jpg/250x188.webp",
+     "sito": "AutoScout24",
+     "nuovo": false
+    },
+    {
+     "titolo": "Fiat Grande Panda",
+     "prezzo": 20800,
+     "anno": 2026,
+     "km": 23870,
+     "carburante": "Elettrica/Benzina",
+     "cambio": "Automatico",
+     "luogo": "Desenzano Del Garda - Brescia - BS",
+     "url": "https://www.autoscout24.it/annunci/fiat-grande-panda-hybrid-icon-elettrica-benzina-rosso-cat_ma28mo76901-2873eae8-5a7e-4124-b081-ce38bc1e3897",
+     "immagine": "https://prod.pictures.autoscout24.net/listing-images/2873eae8-5a7e-4124-b081-ce38bc1e3897_0aab8b17-6452-4493-9084-0c32c45088a9.jpg/250x188.webp",
      "sito": "AutoScout24",
      "nuovo": false
     }
