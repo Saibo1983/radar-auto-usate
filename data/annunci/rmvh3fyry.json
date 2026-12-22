@@ -1,5 +1,5 @@
 {
- "data": "2026-12-21T20:37+01:00",
+ "data": "2026-12-22T18:19+01:00",
  "siti": [
   {
    "ricerca": "Fiat Panda",
@@ -10,7 +10,7 @@
   {
    "ricerca": "Fiat Panda",
    "sito": "Subito",
-   "letti": 41,
+   "letti": 42,
    "corrispondono": 0
   },
   {
@@ -104,16 +104,16 @@
     },
     {
      "titolo": "Fiat Grande Panda",
-     "prezzo": 20800,
+     "prezzo": 19990,
      "anno": 2026,
-     "km": 23870,
+     "km": 29982,
      "carburante": "Elettrica/Benzina",
      "cambio": "Automatico",
-     "luogo": "Desenzano Del Garda - Brescia - BS",
-     "url": "https://www.autoscout24.it/annunci/fiat-grande-panda-hybrid-icon-elettrica-benzina-rosso-cat_ma28mo76901-2873eae8-5a7e-4124-b081-ce38bc1e3897",
-     "immagine": "https://prod.pictures.autoscout24.net/listing-images/2873eae8-5a7e-4124-b081-ce38bc1e3897_0aab8b17-6452-4493-9084-0c32c45088a9.jpg/250x188.webp",
+     "luogo": "Torino - TO",
+     "url": "https://www.autoscout24.it/annunci/fiat-grande-panda-grande-panda-1-2-hybrid-la-prima-110cv-edct-elettrica-benzina-cat_ma28mo76901-09829402-aa25-4840-84f8-ca792d0c47a3",
+     "immagine": "https://prod.pictures.autoscout24.net/listing-images/09829402-aa25-4840-84f8-ca792d0c47a3_fb824171-a1fb-4b0f-9c31-7285d21b4394.jpg/250x188.webp",
      "sito": "AutoScout24",
-     "nuovo": false
+     "nuovo": true
     }
    ]
   }

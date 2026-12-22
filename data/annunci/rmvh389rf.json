@@ -1,5 +1,5 @@
 {
- "data": "2026-12-21T20:37+01:00",
+ "data": "2026-12-22T18:19+01:00",
  "siti": [
   {
    "ricerca": "Volkswagen up!",
@@ -11,7 +11,7 @@
    "ricerca": "Volkswagen up!",
    "sito": "Subito",
    "letti": 42,
-   "corrispondono": 0
+   "corrispondono": 1
   },
   {
    "ricerca": "Volkswagen up!",
@@ -64,6 +64,19 @@
      "nuovo": false
     },
     {
+     "titolo": "Volkswagen up! 1.0 3p. move asg Automatica",
+     "prezzo": 8900,
+     "anno": 2018,
+     "km": 107000,
+     "carburante": "Benzina",
+     "cambio": "Sequenziale",
+     "luogo": "Sassano",
+     "url": "https://www.subito.it/auto/volkswagen-up-1-0-3p-move-asg-automatica-salerno-652728390.htm",
+     "immagine": "",
+     "sito": "Subito",
+     "nuovo": false
+    },
+    {
      "titolo": "Volkswagen up!",
      "prezzo": 10900,
      "anno": 2018,
@@ -78,6 +91,19 @@
     },
     {
      "titolo": "Volkswagen up!",
+     "prezzo": 10999,
+     "anno": 2018,
+     "km": 63381,
+     "carburante": "Benzina",
+     "cambio": "Automatico",
+     "luogo": "Sovizzo",
+     "url": "https://www.autoscout24.it/annunci/volkswagen-up-up-5p-2018-5p-1-0-move-60cv-asg-benzina-bianco-cat_ma74mo19750-cc82ae04-1fb4-4807-b3da-ff3af71e07e2",
+     "immagine": "https://prod.pictures.autoscout24.net/listing-images/cc82ae04-1fb4-4807-b3da-ff3af71e07e2_f4315b5a-c42b-4d44-af85-499274efa3c5.jpg/250x188.webp",
+     "sito": "AutoScout24",
+     "nuovo": false
+    },
+    {
+     "titolo": "Volkswagen up!",
      "prezzo": 11000,
      "anno": 2018,
      "km": 45000,
@@ -86,19 +112,6 @@
      "luogo": "Modena",
      "url": "https://www.autoscout24.it/annunci/volkswagen-up-3p-1-0-move-60cv-asg-benzina-cat_ma74mo19750-af75587f-d7ff-45af-b7b7-effc7697c3c1",
      "immagine": "https://prod.pictures.autoscout24.net/listing-images/af75587f-d7ff-45af-b7b7-effc7697c3c1_888b2b30-605c-4179-971a-aad8e2cb1c5f.jpg/250x188.webp",
-     "sito": "AutoScout24",
-     "nuovo": false
-    },
-    {
-     "titolo": "Volkswagen up!",
-     "prezzo": 11300,
-     "anno": 2018,
-     "km": 63381,
-     "carburante": "Benzina",
-     "cambio": "Automatico",
-     "luogo": "Sovizzo",
-     "url": "https://www.autoscout24.it/annunci/volkswagen-up-up-5p-2018-5p-1-0-move-60cv-asg-benzina-bianco-cat_ma74mo19750-cc82ae04-1fb4-4807-b3da-ff3af71e07e2",
-     "immagine": "https://prod.pictures.autoscout24.net/listing-images/cc82ae04-1fb4-4807-b3da-ff3af71e07e2_f4315b5a-c42b-4d44-af85-499274efa3c5.jpg/250x188.webp",
      "sito": "AutoScout24",
      "nuovo": false
     },
