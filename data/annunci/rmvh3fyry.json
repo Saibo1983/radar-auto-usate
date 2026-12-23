@@ -1,11 +1,11 @@
 {
- "data": "2026-12-22T18:19+01:00",
+ "data": "2026-12-23T17:57+01:00",
  "siti": [
   {
    "ricerca": "Fiat Panda",
    "sito": "AutoScout24",
    "letti": 20,
-   "corrispondono": 5
+   "corrispondono": 4
   },
   {
    "ricerca": "Fiat Panda",
@@ -101,19 +101,6 @@
      "immagine": "https://prod.pictures.autoscout24.net/listing-images/d78f083b-1d41-4be1-afe8-d8202ff8c89f_a8650d0e-7eba-4b9e-8cb2-9562a42739be.jpg/250x188.webp",
      "sito": "AutoScout24",
      "nuovo": false
-    },
-    {
-     "titolo": "Fiat Grande Panda",
-     "prezzo": 19990,
-     "anno": 2026,
-     "km": 29982,
-     "carburante": "Elettrica/Benzina",
-     "cambio": "Automatico",
-     "luogo": "Torino - TO",
-     "url": "https://www.autoscout24.it/annunci/fiat-grande-panda-grande-panda-1-2-hybrid-la-prima-110cv-edct-elettrica-benzina-cat_ma28mo76901-09829402-aa25-4840-84f8-ca792d0c47a3",
-     "immagine": "https://prod.pictures.autoscout24.net/listing-images/09829402-aa25-4840-84f8-ca792d0c47a3_fb824171-a1fb-4b0f-9c31-7285d21b4394.jpg/250x188.webp",
-     "sito": "AutoScout24",
-     "nuovo": true
     }
    ]
   }
