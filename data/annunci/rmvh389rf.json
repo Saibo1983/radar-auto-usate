@@ -1,17 +1,17 @@
 {
- "data": "2026-12-23T17:57+01:00",
+ "data": "2026-12-24T17:56+01:00",
  "siti": [
   {
    "ricerca": "Volkswagen up!",
    "sito": "AutoScout24",
    "letti": 20,
-   "corrispondono": 5
+   "corrispondono": 6
   },
   {
    "ricerca": "Volkswagen up!",
    "sito": "Subito",
-   "letti": 39,
-   "corrispondono": 2
+   "letti": null,
+   "corrispondono": null
   },
   {
    "ricerca": "Volkswagen up!",
@@ -44,7 +44,10 @@
    "corrispondono": 0
   }
  ],
- "problemi": [],
+ "problemi": [
+  "Subito (Fiat Panda): non raggiungibile, HTTP 403",
+  "Subito (Volkswagen up!): non raggiungibile, HTTP 403"
+ ],
  "ricerche": [
   {
    "id": "rmvh389rf",
@@ -61,32 +64,6 @@
      "url": "https://www.autoscout24.it/annunci/volkswagen-up-up-5p-1-0-high-up-75cv-asg-5-porte-tagliandata-benzina-bianco-cat_ma74mo19750-4b0015ad-0c01-4a08-9513-6b2cab8e8048",
      "immagine": "https://prod.pictures.autoscout24.net/listing-images/4b0015ad-0c01-4a08-9513-6b2cab8e8048_2912a65b-b28c-414b-8421-6876224750bb.jpg/250x188.webp",
      "sito": "AutoScout24",
-     "nuovo": false
-    },
-    {
-     "titolo": "Volkswagen up! 1.0 3p. move BlueMotion Technology",
-     "prezzo": 8800,
-     "anno": 2018,
-     "km": 104000,
-     "carburante": "Benzina",
-     "cambio": "Automatico",
-     "luogo": "La Spezia",
-     "url": "https://www.subito.it/auto/volkswagen-up-1-0-3p-move-bluemotion-technology-la-spezia-660832381.htm",
-     "immagine": "",
-     "sito": "Subito",
-     "nuovo": false
-    },
-    {
-     "titolo": "Volkswagen up! 1.0 3p. move asg Automatica",
-     "prezzo": 8900,
-     "anno": 2018,
-     "km": 107000,
-     "carburante": "Benzina",
-     "cambio": "Sequenziale",
-     "luogo": "Sassano",
-     "url": "https://www.subito.it/auto/volkswagen-up-1-0-3p-move-asg-automatica-salerno-652728390.htm",
-     "immagine": "",
-     "sito": "Subito",
      "nuovo": false
     },
     {
@@ -127,6 +104,19 @@
      "immagine": "https://prod.pictures.autoscout24.net/listing-images/af75587f-d7ff-45af-b7b7-effc7697c3c1_888b2b30-605c-4179-971a-aad8e2cb1c5f.jpg/250x188.webp",
      "sito": "AutoScout24",
      "nuovo": false
+    },
+    {
+     "titolo": "Volkswagen up!",
+     "prezzo": 12900,
+     "anno": 2019,
+     "km": 75000,
+     "carburante": "Benzina",
+     "cambio": "Automatico",
+     "luogo": "Garlenda",
+     "url": "https://www.autoscout24.it/annunci/volkswagen-up-high-75cv-autom-int-pelle-tetto-service-vw-benzina-rosso-cat_ma74mo19750-a467ee25-d801-4ac0-9ff1-369817528e4e",
+     "immagine": "https://prod.pictures.autoscout24.net/listing-images/a467ee25-d801-4ac0-9ff1-369817528e4e_d84aa36c-d6b6-4a0f-8fbd-de00854d707f.jpg/250x188.webp",
+     "sito": "AutoScout24",
+     "nuovo": true
     },
     {
      "titolo": "Volkswagen up!",
