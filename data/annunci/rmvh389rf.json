@@ -1,5 +1,5 @@
 {
- "data": "2026-12-24T17:56+01:00",
+ "data": "2026-12-25T17:57+01:00",
  "siti": [
   {
    "ricerca": "Volkswagen up!",
@@ -10,8 +10,8 @@
   {
    "ricerca": "Volkswagen up!",
    "sito": "Subito",
-   "letti": null,
-   "corrispondono": null
+   "letti": 38,
+   "corrispondono": 0
   },
   {
    "ricerca": "Volkswagen up!",
@@ -44,10 +44,7 @@
    "corrispondono": 0
   }
  ],
- "problemi": [
-  "Subito (Fiat Panda): non raggiungibile, HTTP 403",
-  "Subito (Volkswagen up!): non raggiungibile, HTTP 403"
- ],
+ "problemi": [],
  "ricerche": [
   {
    "id": "rmvh389rf",
@@ -116,7 +113,7 @@
      "url": "https://www.autoscout24.it/annunci/volkswagen-up-high-75cv-autom-int-pelle-tetto-service-vw-benzina-rosso-cat_ma74mo19750-a467ee25-d801-4ac0-9ff1-369817528e4e",
      "immagine": "https://prod.pictures.autoscout24.net/listing-images/a467ee25-d801-4ac0-9ff1-369817528e4e_d84aa36c-d6b6-4a0f-8fbd-de00854d707f.jpg/250x188.webp",
      "sito": "AutoScout24",
-     "nuovo": true
+     "nuovo": false
     },
     {
      "titolo": "Volkswagen up!",

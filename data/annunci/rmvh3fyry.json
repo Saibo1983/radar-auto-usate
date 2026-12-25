@@ -1,5 +1,5 @@
 {
- "data": "2026-12-24T17:56+01:00",
+ "data": "2026-12-25T17:57+01:00",
  "siti": [
   {
    "ricerca": "Fiat Panda",
@@ -10,8 +10,8 @@
   {
    "ricerca": "Fiat Panda",
    "sito": "Subito",
-   "letti": null,
-   "corrispondono": null
+   "letti": 42,
+   "corrispondono": 0
   },
   {
    "ricerca": "Fiat Panda",
@@ -44,10 +44,7 @@
    "corrispondono": 0
   }
  ],
- "problemi": [
-  "Subito (Fiat Panda): non raggiungibile, HTTP 403",
-  "Subito (Volkswagen up!): non raggiungibile, HTTP 403"
- ],
+ "problemi": [],
  "ricerche": [
   {
    "id": "rmvh3fyry",
