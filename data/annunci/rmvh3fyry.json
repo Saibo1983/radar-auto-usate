@@ -1,11 +1,11 @@
 {
- "data": "2026-12-25T17:57+01:00",
+ "data": "2026-12-26T16:58+01:00",
  "siti": [
   {
    "ricerca": "Fiat Panda",
    "sito": "AutoScout24",
-   "letti": 20,
-   "corrispondono": 4
+   "letti": 19,
+   "corrispondono": 5
   },
   {
    "ricerca": "Fiat Panda",
@@ -101,6 +101,19 @@
      "immagine": "https://prod.pictures.autoscout24.net/listing-images/d78f083b-1d41-4be1-afe8-d8202ff8c89f_a8650d0e-7eba-4b9e-8cb2-9562a42739be.jpg/250x188.webp",
      "sito": "AutoScout24",
      "nuovo": false
+    },
+    {
+     "titolo": "Fiat Grande Panda",
+     "prezzo": 18500,
+     "anno": 2026,
+     "km": 15486,
+     "carburante": "Elettrica/Benzina",
+     "cambio": "Automatico",
+     "luogo": "Alcamo - Trapani - Tp",
+     "url": "https://www.autoscout24.it/annunci/fiat-grande-panda-1-2-110-cv-hybrid-edct-la-prima-elettrica-benzina-bianco-cat_ma28mo76901-b91b1fa0-ddeb-4bd5-8e7c-0db0e1ebdedb",
+     "immagine": "https://prod.pictures.autoscout24.net/listing-images/b91b1fa0-ddeb-4bd5-8e7c-0db0e1ebdedb_ba74a79e-b88b-4737-994d-af17c9aee506.jpg/250x188.webp",
+     "sito": "AutoScout24",
+     "nuovo": true
     }
    ]
   }
