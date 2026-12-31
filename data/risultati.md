@@ -1,4 +1,4 @@
-# Prova del 30/12/2026 21:42
+# Prova del 31/12/2026 18:38
 
 | Ricerca | Sito | Annunci letti | Corrispondono |
 |---|---|---|---|
@@ -9,8 +9,8 @@
 | Fiat Panda | [Automoto](https://www.automoto.it/auto-usate/fiat/panda) | 13 | 0 |
 | Fiat Panda | [Autohero](https://www.autohero.com/it/search/?brand=fiat&model=panda) | 24 | 0 |
 | Fiat Panda | [Spoticar](https://www.spoticar.it/trova-veicoli-usati/fiat/panda) | 11 | 0 |
-| Volkswagen up! | [AutoScout24](https://www.autoscout24.it/lst/volkswagen/up?atype=C&cy=I&damaged_listing=exclude&sort=age&desc=1&ustate=N%2CU&fregfrom=2018&kmto=150000&fuel=B&gear=A) | 20 | 6 |
-| Volkswagen up! | [Subito](https://www.subito.it/annunci-italia/vendita/auto/?q=Volkswagen+up%21&ys=2018) | 42 | 1 |
+| Volkswagen up! | [AutoScout24](https://www.autoscout24.it/lst/volkswagen/up?atype=C&cy=I&damaged_listing=exclude&sort=age&desc=1&ustate=N%2CU&fregfrom=2018&kmto=150000&fuel=B&gear=A) | 16 | 6 |
+| Volkswagen up! | [Subito](https://www.subito.it/annunci-italia/vendita/auto/?q=Volkswagen+up%21&ys=2018) | 42 | 0 |
 | Volkswagen up! | [Automobile.it](https://www.automobile.it/vw-up) | 20 | 0 |
 | Volkswagen up! | [Quattroruote](https://www.quattroruote.it/auto-usate/annunci/marca-volkswagen/modello-up/anno-dal-2018) | 15 | 0 |
 | Volkswagen up! | [Automoto](https://www.automoto.it/auto-usate/volkswagen/up) | 13 | 0 |
@@ -25,9 +25,8 @@
 - [Fiat Panda](https://www.autoscout24.it/annunci/fiat-panda-0-9-twinair-turbo-ss-lounge-dual-logic-benzina-argento-cat_ma28mo1746-8b65a1b9-9c18-46ce-aa8e-787b5c3bfe36) · 8900 € · 2018 · 168027 km · AutoScout24
 - [Fiat Panda](https://www.autoscout24.it/annunci/fiat-panda-0-9-twinair-turbo-85cv-e6-ss-easy-dualogic-benzina-rosso-cat_ma28mo1746-d78f083b-1d41-4be1-afe8-d8202ff8c89f) · 9850 € · 2018 · 112600 km · AutoScout24
 
-### Volkswagen up! (7)
+### Volkswagen up! (6)
 - [Volkswagen up!](https://www.autoscout24.it/annunci/volkswagen-up-up-5p-1-0-high-up-75cv-asg-5-porte-tagliandata-benzina-bianco-cat_ma74mo19750-4b0015ad-0c01-4a08-9513-6b2cab8e8048) · 8500 € · 2019 · 127800 km · AutoScout24
-- [Volkswagen up! 1.0 3p. move asg Automatica](https://www.subito.it/auto/volkswagen-up-1-0-3p-move-asg-automatica-salerno-652728390.htm) · 8900 € · 2018 · 107000 km · Subito
 - [Volkswagen up!](https://www.autoscout24.it/annunci/volkswagen-up-up-5p-1-0-move-up-60cv-asg-benzina-bianco-cat_ma74mo19750-da643c2b-cfae-40ad-a089-b805100d43cf) · 10900 € · 2018 · 130000 km · AutoScout24
 - [Volkswagen up!](https://www.autoscout24.it/annunci/volkswagen-up-up-5p-2018-5p-1-0-move-60cv-asg-benzina-bianco-cat_ma74mo19750-cc82ae04-1fb4-4807-b3da-ff3af71e07e2) · 10999 € · 2018 · 63381 km · AutoScout24
 - [Volkswagen up!](https://www.autoscout24.it/annunci/volkswagen-up-3p-1-0-move-60cv-asg-benzina-cat_ma74mo19750-af75587f-d7ff-45af-b7b7-effc7697c3c1) · 11000 € · 2018 · 45000 km · AutoScout24
